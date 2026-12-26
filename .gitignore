@@ -1,0 +1,25 @@
+# Ignore everything by default.
+*
+
+# Allow directories so README and YAML files can be matched below.
+!*/
+
+# Keep this file and allow README and YAML files.
+!/.gitignore
+!README
+!README.*
+!*.yml
+!*.yaml
+
+# Ignore Python virtual environments.
+**/.venv/
+**/venv/
+**/env/
+/bin/
+/include/
+/lib/
+/lib64/
+/pyvenv.cfg
+
+# Ansible Builder output.
+/context/
